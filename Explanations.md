@@ -22,8 +22,9 @@ If the scar misses, both the hair residue \& bloody footprint are guaranteed. Ho
 
 
 
-|Marko \& Sofia|Scratch on the hand|
+|Pair Name|Scar|
 |-|-|
+|Marko \& Sofia|Scratch on the hand|
 |Reginald \& Ingrid|Broken fingernail|
 |Julian \& Elias|Small cut on neck|
 
