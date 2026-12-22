@@ -54,9 +54,9 @@ Players must gather evidence, compare testimonies, inspect the crime scene, and 
  
 1. Clone the repo:
 ```
-   git clone https://github.com/nicholas59990/Liminophobia.git
+   git clone https://github.com/nicholas59990/Case_Closed.git
 ```
-2. Open Unity Hub, click **Add → Add project from disk**, and select the `Limno_Myst` folder.
+2. Open Unity Hub, click **Add → Add project from disk**, and select the `Mud_Myst` folder.
 3. Open the project and load the starting scene.
 4. Press **Play**.
 > The first open may take a while, since Unity regenerates the `Library` folder (which is intentionally not tracked by Git).
