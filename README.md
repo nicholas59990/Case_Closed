@@ -43,3 +43,20 @@ Players must gather evidence, compare testimonies, inspect the crime scene, and 
 * Multiple endings
 * Save/Load system
 * Sound and ambient atmosphere
+
+## Getting Started
+ 
+### Requirements
+ 
+- Unity (version: 6000.5.7f1)
+- Git
+### Running the project
+ 
+1. Clone the repo:
+```
+   git clone https://github.com/nicholas59990/Liminophobia.git
+```
+2. Open Unity Hub, click **Add → Add project from disk**, and select the `Limno_Myst` folder.
+3. Open the project and load the starting scene.
+4. Press **Play**.
+> The first open may take a while, since Unity regenerates the `Library` folder (which is intentionally not tracked by Git).
