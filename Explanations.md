@@ -10,6 +10,17 @@ Hair residue is a strand or fibre. Reginald is bald, so his residue is scalp oil
 
 Rat Poison \& Silencer Pistol/Revolver have no original location on the map. Thus, they are assumed to have been brought into the house by the killer, and are only found as the murder weapon
 
+1. Rat Poison
+2. Kitchen Knife (Seen in Kitchen)
+3. Rope (Seen in Greenhouse)
+4. Rubber Chicken (Seen in Library)
+5. Golf Club (Seen in Victim's Room/Julian's Room)
+6. Letter Opener (Seen in Study)
+7. Bottle of Beer (Seen in Kitchen)
+8. Silencer Pistol/Revolver
+9. Baseball Bat (Seen in Study)
+10. Antique Trophy (Seen in Library)
+
 ### **Random Aspects Explanation**
 
 Default
@@ -55,3 +66,8 @@ If the scar misses, both the hair residue \& bloody footprint are guaranteed. Ho
 2. If the scar roll hits, the killer and their partner both show their pair's scar. Nobody else does 
 3. The player notices the scar while talking to a suspect or examining them
 4. They break the tie with hair or footprint. Each pair differs in both, so either clue works
+
+### **Accessibilities Explanation**
+
+- From 8-8:30 PM No Access to Washroom
+- From 8-9:30 PM No Access to Julian's room, Victim's Room, Detective's Room
