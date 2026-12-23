@@ -18,25 +18,6 @@ If the scar misses, both the hair residue \& bloody footprint are guaranteed. Ho
 
 
 
-#### **Scar Explanation**
-
-
-
-|Pair Name|Scar|
-|-|-|
-|Marko \& Sofia|Scratch on the hand|
-|Reginald \& Ingrid|Broken fingernail|
-|Julian \& Elias|Small cut on neck|
-
-
-
-1. The game picks the killer
-2. If the scar roll hits, the killer and their partner both show their pair's scar. Nobody else does 
-3. The player notices the scar while talking to a suspect or examining them
-4. They break the tie with hair or footprint. Each pair differs in both, so either clue works
-
-
-
 ### **Random Aspects Explanation**
 
 
@@ -65,3 +46,22 @@ If Hair Residue Misses
 - 1/7 chance for Dropped Jewellery from Murderer
 - 1/6 chance for Bloody Weapon
 - Guaranteed for Bloody Footprint
+
+
+
+#### **Scar Explanation**
+
+
+
+|Pair Name|Scar|
+|-|-|
+|Marko \& Sofia|Scratch on the hand|
+|Reginald \& Ingrid|Broken fingernail|
+|Julian \& Elias|Small cut on neck|
+
+
+
+1. The game picks the killer
+2. If the scar roll hits, the killer and their partner both show their pair's scar. Nobody else does 
+3. The player notices the scar while talking to a suspect or examining them
+4. They break the tie with hair or footprint. Each pair differs in both, so either clue works
