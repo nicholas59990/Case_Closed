@@ -10,17 +10,7 @@ Hair residue is a strand or fibre. Reginald is bald, so his residue is scalp oil
 
 Rat Poison \& Silencer Pistol/Revolver have no original location on the map. Thus, they are assumed to have been brought into the house by the killer, and are only found as the murder weapon
 
-### **Physical Aspects Explanation**
-
-
-
-If the scar misses, both the hair residue \& bloody footprint are guaranteed. However, if the hair residue misses, the scar must have hit, so the bloody footprint is guaranteed. Therefore, every game gives the player at least two physical traits that, together, identify exactly one suspect. Because it is dark during the murder, nobody can witness it, so an NPC being in the kill room does not mean they are the killer
-
-
-
 ### **Random Aspects Explanation**
-
-
 
 Default
 - 1/6 chance for Murderer
@@ -47,11 +37,11 @@ If Hair Residue Misses
 - 1/6 chance for Bloody Weapon
 - Guaranteed for Bloody Footprint
 
+### **Physical Aspects Explanation**
 
+If the scar misses, both the hair residue \& bloody footprint are guaranteed. However, if the hair residue misses, the scar must have hit, so the bloody footprint is guaranteed. Therefore, every game gives the player at least two physical traits that, together, identify exactly one suspect. Because it is dark during the murder, nobody can witness it, so an NPC being in the kill room does not mean they are the killer
 
 #### **Scar Explanation**
-
-
 
 |Pair Name|Scar|
 |-|-|
