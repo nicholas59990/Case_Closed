@@ -35,3 +35,33 @@ If the scar misses, both the hair residue \& bloody footprint are guaranteed. Ho
 3. The player notices the scar while talking to a suspect or examining them
 4. They break the tie with hair or footprint. Each pair differs in both, so either clue works
 
+
+
+### **Random Aspects Explanation**
+
+
+
+Default
+- 1/6 chance for Murderer
+- 1/6 chance for Body Discovery
+- 1/10 chance for Weapon
+- 1/10 chance for Murder Room
+- **1/5 chance for New Scar**
+- **1/5 chance for Hair Residue**
+- 1/10 chance for Dropped Jewellery from Murderer
+- 1/7 chance for Bloody Weapon
+- 1/6 chance for Bloody Footprint
+- 1/11 chance for Spawn Room (Altered/Unsigned Will)
+- 1/11 chance for Spawn Room (Threatening Letter)
+- 1/11 chance for Spawn Room (Diary Entry Revealing Secret)
+
+If Scar Misses
+- 1/9 chance for Dropped Jewellery from Murderer
+- 1/6 chance for Bloody Weapon
+- Guaranteed for Hair Residue
+- Guaranteed for Bloody Footprint
+
+If Hair Residue Misses
+- 1/7 chance for Dropped Jewellery from Murderer
+- 1/6 chance for Bloody Weapon
+- Guaranteed for Bloody Footprint
